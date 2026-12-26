@@ -1,0 +1,94 @@
+site_name: Causal Discovery Agent
+site_description: >-
+  An experimenter that learns a causal graph by choosing interventions under a
+  sample budget, to be compared against an exact Bayes-optimal experimental
+  designer on a five-variable linear-Gaussian lab. Early-stage work in progress.
+site_url: https://mamuncseru.github.io/Causal-Discovery-Agent/
+repo_url: https://github.com/mamuncseru/Causal-Discovery-Agent
+repo_name: mamuncseru/Causal-Discovery-Agent
+edit_uri: ""
+copyright: Research project · work in progress
+
+theme:
+  name: material
+  custom_dir: overrides
+  palette:
+    - scheme: default
+      primary: amber
+      accent: orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: amber
+      accent: orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/mamuncseru/Causal-Discovery-Agent
+  generator: false
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Design Overview: end-to-end.md
+  - Tutorials:
+      - Overview: tutorials/index.md
+      - "01 · Build a world in the lab": tutorials/build-a-world.md
+      - "02 · DAGs and equivalence classes": tutorials/equivalence-classes.md
+  - Concepts: concepts.md
+  - Guides:
+      - Implementing an environment: guides/new-environment.md
+      - Budgets and common random numbers: guides/reproducibility.md
+  - Results: results.md
+  - Roadmap: roadmap.md
+  - Source ↗: https://github.com/mamuncseru/Causal-Discovery-Agent
